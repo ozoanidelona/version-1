@@ -7,3 +7,7 @@
 body {
      background-color: aqua;
 }
+header {
+    background-color: gold;
+    padding: 2rem;
+}
